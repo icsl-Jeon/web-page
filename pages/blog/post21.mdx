@@ -36,7 +36,7 @@ along a guide path, drastically reducing computation time at the cost of global
 optimality.
 
 <Image
-  src="/images/post21/roadmap-sampling.png"
+  src="/web-page/images/post21/roadmap-sampling.png"
   width={500}
   height={500}
   className="my-3 mx-auto"
@@ -51,7 +51,7 @@ previous combination, this can impair global optimality, as strictly passing
 through waypoints can be inefficient in a global sense.
 
 <Image
-  src="/images/post21/roadmap-search.png"
+  src="/web-page/images/post21/roadmap-search.png"
   width={1000}
   height={500}
   className="my-10"
@@ -69,7 +69,7 @@ roads until the goal, and the best is selected as a good approximate of the
 global optimal. Refer the below figure [3].
 
 <Image
-  src="/images/post21/roadmap-optim.png"
+  src="/web-page/images/post21/roadmap-optim.png"
   width={1000}
   height={500}
   className="mx-auto my-3"
@@ -85,7 +85,7 @@ single RRT* with kinematic steering, they proposed two steps: simple RRT* with
 the straight line steering + quadratic programming on polynomial coefficients.
 
 <Image
-  src="/images/post21/sampling-optimization.png"
+  src="/web-page/images/post21/sampling-optimization.png"
   width={800}
   height={500}
   className="m-2 my-5"
@@ -133,7 +133,7 @@ expensive, we can first reflect them in high-quality waypoints and the remainder
 of objectives is further considered in the following numerical optimization.
 
 <Image
-  src="/images/post21/search-optim.png"
+  src="/web-page/images/post21/search-optim.png"
   width={600}
   height={500}
   className="m-2 mx-auto"
@@ -160,7 +160,7 @@ dynamically feasible optimization. As an application, parking among complex
 obstacles can be solved by this approach as [9] and [10].
 
 <Image
-  src="/images/post21/search-non.png"
+  src="/web-page/images/post21/search-non.png"
   width={800}
   height={500}
   className="m-2 mx-auto"
@@ -172,7 +172,7 @@ steering, it can look jerky. Authors of [11] adopted the conjugate gradient
 method for smoothing and safety (see below figure).
 
 <Image
-  src="/images/post21/search-optim2.png"
+  src="/web-page/images/post21/search-optim2.png"
   width={800}
   height={500}
   className="m-2 mx-auto"

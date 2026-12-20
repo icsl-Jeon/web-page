@@ -37,7 +37,7 @@ const config: DocsThemeConfig = {
   head: function useHead() {
     return (
       <>
-        <link rel="icon" href="/favicon.ico" type="image/ico" />
+        <link rel="icon" href="/web-page/favicon.ico" type="image/ico" />
         <meta name="theme-color" content="#fff" />
         <meta name="og:title" content={"Boseong Jeon"} />
         <meta name="description" content="Web page of Boseong Jeon" />

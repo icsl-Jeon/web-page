@@ -1,5 +1,6 @@
 import { ReactElement } from 'react';
 import NextLink from 'next/link';
+import { useRouter } from 'next/router';
 import clsx from 'clsx';
 import { format } from 'date-fns';
 import {Heading} from '@/components/heading'
@@ -30,6 +31,7 @@ export const BlogCardList = ({
   articles: MetaWithLink[];
   className?: string;
 }): ReactElement => {
+  const { basePath } = useRouter();
   return (
     <div className={clsx('my-12 flex flex-wrap justify-center gap-x-7 gap-y-10', className)}>
       {articles.map(article => (
@@ -54,7 +56,7 @@ export const BlogCardList = ({
           hover:dark:border-[#7F818C]"
         >
           <img
-            src={article.thumbnail ?? article.image}
+            src={`${basePath}${article.thumbnail ?? article.image}`}
             alt="Article logo"
             className="drag-none h-[164px] w-full object-cover"
           />

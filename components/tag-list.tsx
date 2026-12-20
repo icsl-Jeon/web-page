@@ -48,7 +48,7 @@ export const TagList = ({
         return (
           <Tag
             key={tag}
-            href={asLink ? `/blog/tag/${tag}` : ''}
+            href={asLink ? `${router.basePath}/blog?tag=${tag}` : ''}
             isActive={tag === router.query.tag}
           >
             {withCount && count > 0 ? `${tag} (${count})` : tag}

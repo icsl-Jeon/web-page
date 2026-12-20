@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useRouter } from "next/router";
 
 interface Props {
   data: Array<{
@@ -8,6 +9,9 @@ interface Props {
 
 const Carousel: React.FC<Props> = ({ data }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
+  const { basePath } = useRouter();
+  const withBase = (src: string) =>
+    src.startsWith("/") ? `${basePath}${src}` : src;
 
   if (!data.length) return null;
 
@@ -16,14 +20,14 @@ const Carousel: React.FC<Props> = ({ data }) => {
   return (
     <div className="my-8 mx-auto max-w-4xl">
       <video
-        key={currentVideo.src}
+        key={withBase(currentVideo.src)}
         controls
         playsInline
         preload="metadata"
         className="block w-full rounded-lg bg-black shadow-lg"
         style={{ aspectRatio: "1286 / 782" }}
       >
-        <source src={currentVideo.src} type="video/mp4" />
+        <source src={withBase(currentVideo.src)} type="video/mp4" />
         Your browser does not support the video tag.
       </video>
 

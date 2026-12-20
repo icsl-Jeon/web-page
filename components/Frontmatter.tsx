@@ -12,7 +12,7 @@ interface State {}
 
 const Frontmatter: React.FC<Props> = () => {
   const { frontMatter } = useConfig();
-  const { locale } = useRouter();
+  const { locale, basePath } = useRouter();
 
   return (
     <div className="text-center">
@@ -20,7 +20,7 @@ const Frontmatter: React.FC<Props> = () => {
         {dayjs(frontMatter.date).format("LL")}
       </div>
       <Image
-        src={frontMatter.thumbnail}
+        src={frontMatter.thumbnail?.startsWith("/") ? `${basePath}${frontMatter.thumbnail}` : frontMatter.thumbnail}
         width={700}
         height={700}
         alt={frontMatter.description}
